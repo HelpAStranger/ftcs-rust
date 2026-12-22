@@ -1,0 +1,8 @@
+[package]
+name = "ftcs-rust"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Demonstração de difusão bidimensional com FTCS explícito"
+
+[dependencies]
